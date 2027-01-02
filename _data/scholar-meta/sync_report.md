@@ -1,7 +1,7 @@
-# Scholar sync report - 2026-11-11 08:05 UTC
+# Scholar sync report - 2027-01-02 08:10 UTC
 
 - Kept (corresponding, last 10 years): 15
-- New recent papers awaiting corresponding-author review: 42
+- New recent papers awaiting corresponding-author review: 36
 
 ## Recent papers NOT marked corresponding (add the title to `corresponding_titles` in _data/scholar_pubs.yml to publish them)
 
@@ -19,12 +19,12 @@
 ? Joint task offloading and resource allocation for vehicular edge computing based on V2I and V2V modes (2023) - W Fan, Y Su, J Liu, S Li, W Huang, F Wu, Y Liu
 ? Evaluating spatial accessibility to healthcare services from the lens of emergency hospital visits based on floating car data (2022) - W Jiao, W Huang, H Fan
 ? An unmixing-based spatial downscaling fusion approach for the MODIS evapotranspiration product (2022) - H Lu, W Huang, Y Zeng, P Wang, X Pi, W Liu
-? 3D point cloud for cultural heritage: A scientometric survey (2022) - S Yang, S Xu, W Huang
 ? Travel mode classification based on GNSS trajectories and open geospatial data (2022) - H Wu, H Jin, Z Xu, C Liu, J Li, W Huang
 ? Understanding spatiotemporal trip purposes of urban micro-mobility from the lens of dockless e-scooter sharing (2022) - H Li, Z Yuan, T Novack, W Huang, A Zipf
 ? Detecting spatiotemporal traffic events using geosocial media data (2022) - S Xu, S Li, W Huang, R Wen
 ? What were GIScience scholars interested in during the past decades? (2022) - W Huang
 ? Travel-mode classification based on GPS-trajectory data and geographic information using an XGBoost classifier (2022) - H Jin, H Wu, Z Xu, W Huang, C Liu
+? 3D point cloud for cultural heritage: A scientometric survey (2022) - S Yang, S Xu, W Huang
 ? Volunteered geographic information research in the first decade: visualizing and analyzing the author connectedness of selected journal articles in GIScience (2020) - Y Yan, D Ma, W Huang, CC Feng, H Fan, Y Deng, J Xu
 ? A social media based approach for route planning during urban events (2020) - Z Wang, W Huang
 ? Volunteered geographic information research in the first decade: a narrative review of selected journal articles in GIScience (2020) - Y Yan, CC Feng, W Huang, H Fan, YC Wang, A Zipf
@@ -41,9 +41,3 @@
 ? Coupling maximum entropy modeling with geotagged social media data to determine the geographic distribution of tourists (2018) - Y Yan, CL Kuo, CC Feng, W Huang, H Fan, A Zipf
 ? Towards detecting the crowd involved in social events (2017) - W Huang, H Fan, A Zipf
 ? Forest fire spread simulating model using cellular automaton with extreme learning machine (2017) - Z Zheng, W Huang, S Li, Y Zeng
-? A 3D GIS-based interactive registration mechanism for outdoor augmented reality system (2016) - W Huang, M Sun, S Li
-? Multi-agent based simulation of optimal urban land use allocation in the middle reaches of the Yangtze River, China (2016) - Y Zeng, W Huang, W Jin, S Li
-? A three-step spatial-temporal clustering method for human activity pattern analysis (2016) - W Huang, S Li, S Xu
-? Understanding human activity patterns based on space-time-semantics (2016) - W Huang, S Li
-? A new burn severity index based on land surface temperature and enhanced vegetation index (2016) - Z Zheng, Y Zeng, S Li, W Huang
-? Modeling intra-urban human activity patterns using crowdsourcing GPS and Geosocial Media Data (2016) - W Huang
